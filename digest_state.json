@@ -1,31 +1,7 @@
 {
- "last_sent": "2026-11-28",
- "sent_at": "2026-11-28 08:00:06",
+ "last_sent": "2026-11-29",
+ "sent_at": "2026-11-29 08:00:20",
  "recent": [
-  {
-   "date": "2026-11-21",
-   "key": "4aacf31011a35eda",
-   "tk": "10dd7b0eacd1328f",
-   "title": "Anthropic完成创纪录IPO，募资约935亿美元"
-  },
-  {
-   "date": "2026-11-21",
-   "key": "7940d94850021709",
-   "tk": "1cdfe5c3eaab108b",
-   "title": "Anthropic上市首日涨17%，市值一度破2万亿美元"
-  },
-  {
-   "date": "2026-11-21",
-   "key": "f0e77c900b9f7797",
-   "tk": "9198e37de056d064",
-   "title": "英伟达停止向中国销售H200芯片"
-  },
-  {
-   "date": "2026-11-21",
-   "key": "b268c324f6e6fefc",
-   "tk": "5f3a6a820141261f",
-   "title": "华为云开放昇腾具身世界模型训练底座"
-  },
   {
    "date": "2026-11-22",
    "key": "48a4c6954b6b4d48",
@@ -109,6 +85,24 @@
    "key": "c881f1e7111092b0",
    "tk": "9f5ff84d82c09ae1",
    "title": "Nvidia hits pause on chip shipments to S"
+  },
+  {
+   "date": "2026-11-29",
+   "key": "da0dc6110f1178a4",
+   "tk": "4a7de052de61ce9a",
+   "title": "OpenAI’s new countersuit accuses Apple o"
+  },
+  {
+   "date": "2026-11-29",
+   "key": "7fe342bc7af0cd36",
+   "tk": "36010c46774550f4",
+   "title": "9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速"
+  },
+  {
+   "date": "2026-11-29",
+   "key": "2106bacacc064636",
+   "tk": "0560ad317d2db3b9",
+   "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开"
   }
  ]
 }
