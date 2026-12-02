@@ -1,19 +1,7 @@
 {
- "last_sent": "2026-12-01",
- "sent_at": "2026-12-01 08:00:12",
+ "last_sent": "2026-12-02",
+ "sent_at": "2026-12-02 08:00:09",
  "recent": [
-  {
-   "date": "2026-11-24",
-   "key": "43b498f2b7e3dbe0",
-   "tk": "265ff41db0569935",
-   "title": "Anthropic launches Claude Ship, letting "
-  },
-  {
-   "date": "2026-11-24",
-   "key": "f955d48edeaa52ba",
-   "tk": "30e73e509908a95d",
-   "title": "Amazon snaps up Decart’s AI optimization"
-  },
   {
    "date": "2026-11-25",
    "key": "3c6728c1bfd19879",
@@ -109,6 +97,30 @@
    "key": "39066ec1cac597ce",
    "tk": "ac036556cb11e3e1",
    "title": "OpenAI限制对破解加密技术的相关研究"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "44a487b00a162c60",
+   "tk": "7c78d7829f08b3d2",
+   "title": "The unfolding Jensen Huang scandal: a ti"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "bb5e70027525f6c4",
+   "tk": "754b993e80957dc7",
+   "title": "Amazon releases its first open-weight mo"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "53dc691e8d77ef8a",
+   "tk": "4cc59732b711c49c",
+   "title": "亚马逊将部署速度更快的AI芯片，与Cerebras展开竞争"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "492bc18c8a326d95",
+   "tk": "3874d4039c639ebd",
+   "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片"
   }
  ]
 }
