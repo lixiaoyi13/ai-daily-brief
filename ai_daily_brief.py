@@ -56,9 +56,30 @@ MIN_SCORE = 4          # 重大事件门槛（0-5）
 PER_CATEGORY = 2       # 同一类别每天最多几条
 WINDOW_HOURS = 24      # 时间窗
 STATE_FILE = "digest_state.json"   # 今日已发标记 + 最近 RECENT_DAYS 天已发条目（跨天去重）
-RECENT_DAYS = 7        # 跨天去重记忆窗口（天）
+RECENT_DAYS = 30       # 跨天去重记忆窗口（天）：源站会把旧稿换日期重发，7 天扛不住
 MAX_PER_SOURCE = 2     # 单一来源每天最多几条（防单源刷屏）
 NEAR_DUP_RATIO = 0.9   # 本地近似重复阈值（difflib 比对归一化标题）
+
+# 回顾/时间线/汇总类稿件：写的是过去发生的事，只是被重新发版，不该进候选（2026-12-02 加）
+# 分两级：标题命中即判为回顾稿；摘要只认作者的自我描述，避免正文里随口一个「盘点」被误伤。
+RECAP_TITLE_PATTERNS = (
+    re.compile(r"\btimeline\b", re.I),
+    re.compile(r"\brecap\b", re.I),
+    re.compile(r"\broundup\b", re.I),
+    re.compile(r"\bas it happened\b", re.I),
+    re.compile(r"\blive (updates|blog)\b", re.I),
+    re.compile(r"时间线"),
+    re.compile(r"回顾"),
+    re.compile(r"盘点"),
+    re.compile(r"大事记"),
+)
+RECAP_SUMMARY_PATTERNS = (
+    re.compile(r"\btimeline\b", re.I),
+    re.compile(r"\bas it happened\b", re.I),
+    re.compile(r"\blive (updates|blog)\b", re.I),
+    re.compile(r"\breverse-chronological\b", re.I),
+    re.compile(r"\b(recap|roundup) of\b", re.I),
+)
 
 # ---------------------------------------------------------------------------
 # 源清单：tier 1 = 官方一手；tier 2 = 一线科技媒体；tier 3 = 聚合/研究（默认关闭）
@@ -103,6 +124,9 @@ PROMPT = """你是资深 AI 行业编辑，负责给一位中国制造业技术�
 6. 组织变动：头部 AI 公司 CEO/核心联创离职或重大重组。
 
 【明确排除】教程与 How-to、Prompt 技巧、观点评论/预测、非官方测评榜单、例行版本更新（bugfix/小版本）、招聘、活动预告、纯股价波动、无原始出处的二手搬运、软文。
+
+【排除回顾稿】时间线（timeline）、盘点/回顾、汇总、实时更新（live updates）这类稿件不要选——它们讲的是过去发生的事，只是被换了个日期重新发版。
+【摘要写最新状态】「一句话要点」必须写事件当前的状态：出现反转（如辞职后又复职、被起诉后又撤诉）时只能写最新状态，不能只写早期结论。
 
 【时效】只保留发布时间在 {hours} 小时以内的条目：「距今小时」大于 {hours} 或「时间」为空的条目一律不要（旧闻、来路不明的一律不要，宁可少发）。
 
@@ -233,8 +257,13 @@ def _is_tracking(name):
 
 
 def norm_link(u):
-    """去掉锚点与常见追踪参数，让同一篇文章两次抓取得到同一个指纹。"""
+    """去掉锚点、追踪参数，以及路径里的 /YYYY/MM/DD/ 日期段。
+
+    日期段必须去掉：源站会把旧稿搬到新日期路径再发一次（TechCrunch 就干过，
+    2026-11-19 的稿子被 301 到 2026-12-01），不去日期段就会被当成两篇文章。
+    """
     u = (u or "").split("#")[0]
+    u = re.sub(r"/\d{4}/\d{2}/\d{2}/", "/", u)
     base, sep, query = u.partition("?")
     if not sep:
         return base.rstrip("/")
@@ -243,6 +272,18 @@ def norm_link(u):
         if pair and not _is_tracking(pair.split("=", 1)[0]):
             kept.append(pair)
     return (base + ("?" + "&".join(kept) if kept else "")).rstrip("/")
+
+
+def is_recap(title, summary=""):
+    """判断是否「回顾/时间线/汇总」类稿件。
+
+    标题命中即算（标题就是稿件的自我定位）；摘要只看作者的显式描述
+    （timeline / as it happened / live updates / reverse-chronological），
+    避免正文里出现一个「盘点」就把正常新闻误伤。
+    """
+    if any(p.search(title or "") for p in RECAP_TITLE_PATTERNS):
+        return True
+    return any(p.search(summary or "") for p in RECAP_SUMMARY_PATTERNS)
 
 
 _DT_FALLBACK = re.compile(r"^(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2}:\d{2})\s*([+-]\d{2}:?\d{2})?$")
@@ -370,6 +411,7 @@ def collect(feeds, window_hours):
             parsed = parse_feed(raw)
             fresh = 0
             undated = 0
+            recap = 0
             for title, link, summary, pub in parsed:
                 if pub is None:
                     # 拿不到发布时间就丢弃：以前是「保留」，等于让格式异常的源
@@ -377,6 +419,10 @@ def collect(feeds, window_hours):
                     undated += 1
                     continue
                 if pub < since:
+                    continue
+                if is_recap(title, summary):
+                    # 回顾稿：事件是过去的，只是被重新发版（时间戳是真的，新闻是旧的）
+                    recap += 1
                     continue
                 nt, nl = norm_title(title), norm_link(link)
                 if not nt or nt in seen_title or (nl and nl in seen_link):
@@ -395,7 +441,12 @@ def collect(feeds, window_hours):
                     "lang": f["lang"],
                 })
                 fresh += 1
-            note = "，丢弃无发布时间 %d 条" % undated if undated else ""
+            notes = []
+            if undated:
+                notes.append("丢弃无发布时间 %d 条" % undated)
+            if recap:
+                notes.append("丢弃回顾/时间线稿 %d 条" % recap)
+            note = ("，" + "，".join(notes)) if notes else ""
             log("OK   %-22s 解析 %3d 条，24h 内 %3d 条%s" % (f["name"], len(parsed), fresh, note))
         except Exception as e:  # noqa: BLE001
             errors.append("%s: %s" % (f["name"], e))
