@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-02",
- "sent_at": "2026-12-02 08:00:09",
+ "last_sent": "2026-12-03",
+ "sent_at": "2026-12-03 08:00:10",
  "recent": [
   {
    "date": "2026-11-25",
@@ -121,6 +121,30 @@
    "key": "492bc18c8a326d95",
    "tk": "3874d4039c639ebd",
    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "1386aadd75d8fa8a",
+   "tk": "9f1a88d062812800",
+   "title": "Google says its new Gemini 4 voice model"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "0497202c14d617c2",
+   "tk": "30736fc777f8ca6f",
+   "title": "OpenAI just dropped the cost of Dots by "
+  },
+  {
+   "date": "2026-12-03",
+   "key": "791de7027d590f1d",
+   "tk": "3381183f3558f2d3",
+   "title": "Nvidia CEO Jensen Huang’s hearing in a w"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "90bf8071e8c61b92",
+   "tk": "b5e1e6923181612d",
+   "title": "据悉Meta接近达成协议，拟从谷歌与黑石合资企业租赁AI芯片"
   }
  ]
 }
