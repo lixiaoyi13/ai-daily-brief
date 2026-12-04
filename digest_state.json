@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-03",
- "sent_at": "2026-12-03 08:00:10",
+ "last_sent": "2026-12-04",
+ "sent_at": "2026-12-04 08:00:08",
  "recent": [
   {
    "date": "2026-11-25",
@@ -145,6 +145,24 @@
    "key": "90bf8071e8c61b92",
    "tk": "b5e1e6923181612d",
    "title": "据悉Meta接近达成协议，拟从谷歌与黑石合资企业租赁AI芯片"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "f3c70e60312e6818",
+   "tk": "c8a5f3c21dc514f9",
+   "title": "Meta推出Muse Charm AI硬件设备"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "efb90fdeb6829f36",
+   "tk": "3b3423d517de873c",
+   "title": "美司法部超级智能工作组发布企业合规指导方针"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "fedddc22261c7bf3",
+   "tk": "71fe53fa275e3bdf",
+   "title": "Google has a new game-making tool for ‘c"
   }
  ]
 }
