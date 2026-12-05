@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-04",
- "sent_at": "2026-12-04 08:00:08",
+ "last_sent": "2026-12-05",
+ "sent_at": "2026-12-05 08:00:07",
  "recent": [
   {
    "date": "2026-11-25",
@@ -163,6 +163,18 @@
    "key": "fedddc22261c7bf3",
    "tk": "71fe53fa275e3bdf",
    "title": "Google has a new game-making tool for ‘c"
+  },
+  {
+   "date": "2026-12-05",
+   "key": "3acae8b22898041e",
+   "tk": "14c5ce029dd00ae4",
+   "title": "DoorDash systems were hacked using ‘auto"
+  },
+  {
+   "date": "2026-12-05",
+   "key": "f0ffb46773edd4ff",
+   "tk": "cb5da32f7906fcfe",
+   "title": "TSMC adds $100B to Arizona factory becau"
   }
  ]
 }
