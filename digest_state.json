@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-05",
- "sent_at": "2026-12-05 08:00:07",
+ "last_sent": "2026-12-06",
+ "sent_at": "2026-12-06 08:00:06",
  "recent": [
   {
    "date": "2026-11-25",
@@ -175,6 +175,18 @@
    "key": "f0ffb46773edd4ff",
    "tk": "cb5da32f7906fcfe",
    "title": "TSMC adds $100B to Arizona factory becau"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "819f28e69b8a52d5",
+   "tk": "395f02a252b63b79",
+   "title": "Joint statement from OpenAI and Anthropi"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "961468fa815a86e4",
+   "tk": "9271993a1402bfe9",
+   "title": "三星电子正推进收购美国数据中心冷却设备企业Modexus Solutions"
   }
  ]
 }
