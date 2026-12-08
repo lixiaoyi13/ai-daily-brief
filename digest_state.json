@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-07",
- "sent_at": "2026-12-07 08:00:07",
+ "last_sent": "2026-12-08",
+ "sent_at": "2026-12-08 08:00:10",
  "recent": [
   {
    "date": "2026-11-25",
@@ -199,6 +199,24 @@
    "key": "970d386afa13814e",
    "tk": "952d8b437a3c3f87",
    "title": "比特币止住四连跌，Anthropic和OpenAI表示将加快系统迁移"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "3f1b15fb070afa67",
+   "tk": "ea2db8b604715385",
+   "title": "Nvidia, Microsoft, and OpenAI team up to"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "3a99996b6900dcdf",
+   "tk": "64bc50e08ae3dbfb",
+   "title": "Jane Street拟购入CoreWeave发行的30亿美元股权及认股权证"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "d095c6783f02209c",
+   "tk": "4eb7f86015b2c8c2",
+   "title": "Nvidia’s secret deal with Beijing regula"
   }
  ]
 }
