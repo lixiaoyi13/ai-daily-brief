@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-09",
- "sent_at": "2026-12-09 08:00:17",
+ "last_sent": "2026-12-10",
+ "sent_at": "2026-12-10 08:00:20",
  "recent": [
   {
    "date": "2026-11-25",
@@ -235,6 +235,24 @@
    "key": "ceec47db629c1ca0",
    "tk": "95d7cc2be0c074c5",
    "title": "US charges 3 men with diverting Nvidia G"
+  },
+  {
+   "date": "2026-12-10",
+   "key": "84fbf104da57bb4c",
+   "tk": "2068c443e5fa9b34",
+   "title": "谷歌推出Gemini “Minis”虚拟同事，补齐智能体产品短板"
+  },
+  {
+   "date": "2026-12-10",
+   "key": "0a01208335a87819",
+   "tk": "5aa77870b29e816b",
+   "title": "美国参议员霍利将提议禁止新建人工智能数据中心，为期一年"
+  },
+  {
+   "date": "2026-12-10",
+   "key": "6f1ac5857908140f",
+   "tk": "c727e82d2036da36",
+   "title": "AI drug discovery startup Valkai hits $1"
   }
  ]
 }
