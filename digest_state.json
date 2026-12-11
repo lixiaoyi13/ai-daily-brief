@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-10",
- "sent_at": "2026-12-10 08:00:20",
+ "last_sent": "2026-12-11",
+ "sent_at": "2026-12-11 08:00:09",
  "recent": [
   {
    "date": "2026-11-25",
@@ -253,6 +253,24 @@
    "key": "6f1ac5857908140f",
    "tk": "c727e82d2036da36",
    "title": "AI drug discovery startup Valkai hits $1"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "f64bcf2dafe72165",
+   "tk": "11dfce4d63a20b31",
+   "title": "谷歌宣布推出Gemini Transcribe Live 1和Gemini Tr"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "2428f0133924e16a",
+   "tk": "f6be22ee3835d46a",
+   "title": "Jensen Huang says Nvidia will ‘retain ow"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "750a26b1f551a0e9",
+   "tk": "b5d907160139764a",
+   "title": "Nscale对Anthropic承诺投入450亿美元的数据中心启动 “有序缩减施"
   }
  ]
 }
