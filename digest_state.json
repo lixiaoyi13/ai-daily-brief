@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-11",
- "sent_at": "2026-12-11 08:00:09",
+ "last_sent": "2026-12-12",
+ "sent_at": "2026-12-12 08:00:12",
  "recent": [
   {
    "date": "2026-11-25",
@@ -271,6 +271,24 @@
    "key": "750a26b1f551a0e9",
    "tk": "b5d907160139764a",
    "title": "Nscale对Anthropic承诺投入450亿美元的数据中心启动 “有序缩减施"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "a0beaac744c1327e",
+   "tk": "6bdd4284b25cb1fe",
+   "title": "Introducing GPT‑6.3 Astra"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "043929fbd304833b",
+   "tk": "34f1f656e9c583cb",
+   "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥C"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "da265506425ab8b8",
+   "tk": "fd1259fc8a7888ea",
+   "title": "刚刚，OpenAI被曝解散了数学团队"
   }
  ]
 }
