@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-12",
- "sent_at": "2026-12-12 08:00:12",
+ "last_sent": "2026-12-13",
+ "sent_at": "2026-12-13 08:00:07",
  "recent": [
   {
    "date": "2026-11-25",
@@ -289,6 +289,24 @@
    "key": "da265506425ab8b8",
    "tk": "fd1259fc8a7888ea",
    "title": "刚刚，OpenAI被曝解散了数学团队"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "de484c7beb34757b",
+   "tk": "ed2b4166a9753a57",
+   "title": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "4e58333ff84a850d",
+   "tk": "4ce34b25a9186468",
+   "title": "OpenAI reportedly sees major revenue slo"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "c145a99399b0be94",
+   "tk": "e03ab3e33886f5af",
+   "title": "OpenAI推迟公布首款消费级硬件设备，亮相时间由2026年延至2027年"
   }
  ]
 }
