@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-14",
- "sent_at": "2026-12-14 08:00:07",
+ "last_sent": "2026-12-15",
+ "sent_at": "2026-12-15 08:00:20",
  "recent": [
   {
    "date": "2026-11-25",
@@ -313,6 +313,24 @@
    "key": "0c4ee0a0049af043",
    "tk": "128fa16879849d69",
    "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fab"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "b53bc7d1fb410852",
+   "tk": "b0bd25f56f5608cc",
+   "title": "Perplexity raises at $35 billion valuati"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "c349cbc462230d7b",
+   "tk": "659c20513bb38e32",
+   "title": "OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "dbb71c63759e9fc2",
+   "tk": "828f2a312ef505ec",
+   "title": "谷歌发布新版Gemini智能体"
   }
  ]
 }
