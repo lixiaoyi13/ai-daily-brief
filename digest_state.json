@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-15",
- "sent_at": "2026-12-15 08:00:20",
+ "last_sent": "2026-12-16",
+ "sent_at": "2026-12-16 08:00:09",
  "recent": [
   {
    "date": "2026-11-25",
@@ -331,6 +331,24 @@
    "key": "dbb71c63759e9fc2",
    "tk": "828f2a312ef505ec",
    "title": "谷歌发布新版Gemini智能体"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "b42e57a512078174",
+   "tk": "73ca29ebb90ce127",
+   "title": "Nvidia reportedly pauses AI chip shipmen"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "6e78a640f0298f56",
+   "tk": "43cfc3731a0072cd",
+   "title": "Goodfire, one of OpenAI’s safety auditor"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "28df80e18de3f161",
+   "tk": "a708b1f3d2b70dbc",
+   "title": "英伟达据悉为甲骨文提供157亿美元设备融资"
   }
  ]
 }
