@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-16",
- "sent_at": "2026-12-16 08:00:09",
+ "last_sent": "2026-12-17",
+ "sent_at": "2026-12-17 08:00:09",
  "recent": [
   {
    "date": "2026-11-25",
@@ -276,7 +276,8 @@
    "date": "2026-12-12",
    "key": "a0beaac744c1327e",
    "tk": "6bdd4284b25cb1fe",
-   "title": "Introducing GPT‑6.3 Astra"
+   "title": "Introducing GPT‑6.3 Astra",
+   "event_key": "openaigpt6dot3launch"
   },
   {
    "date": "2026-12-12",
@@ -294,7 +295,8 @@
    "date": "2026-12-13",
    "key": "de484c7beb34757b",
    "tk": "ed2b4166a9753a57",
-   "title": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉"
+   "title": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉",
+   "event_key": "openaigpt6dot3launch"
   },
   {
    "date": "2026-12-13",
@@ -312,7 +314,8 @@
    "date": "2026-12-14",
    "key": "0c4ee0a0049af043",
    "tk": "128fa16879849d69",
-   "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fab"
+   "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fab",
+   "event_key": "openaigpt6dot3launch"
   },
   {
    "date": "2026-12-15",
@@ -349,6 +352,30 @@
    "key": "28df80e18de3f161",
    "tk": "a708b1f3d2b70dbc",
    "title": "英伟达据悉为甲骨文提供157亿美元设备融资"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "057414f2b5dcbfa7",
+   "tk": "7c48118339d036f3",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "event_key": "googlegeminilive1duplex1launch",
+   "one_line": "谷歌推出新一代实时语音对话模型，提升自然对话与全双工交互能力。"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "69a66df38a872d41",
+   "tk": "9da4d79ec9f4d178",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "event_key": "googlegeminititaniumlaunch",
+   "one_line": "谷歌推出专用网络安全模型Titanium，已用于发现关键系统零日漏洞。"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "edd3675382697415",
+   "tk": "9e1fac67b94e03cf",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "event_key": "cyera1bfunding",
+   "one_line": "智能体安全公司Cyera融资10亿美元，估值达200亿美元。"
   }
  ]
 }
