@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-17",
- "sent_at": "2026-12-17 08:00:09",
+ "last_sent": "2026-12-18",
+ "sent_at": "2026-12-18 08:00:08",
  "recent": [
   {
    "date": "2026-11-25",
@@ -376,6 +376,30 @@
    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
    "event_key": "cyera1bfunding",
    "one_line": "智能体安全公司Cyera融资10亿美元，估值达200亿美元。"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "7a560f55635c7843",
+   "tk": "2504bcdf0c1089c3",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "event_key": "mistraltwoopenweightmodelslaunch",
+   "one_line": "Mistral推出两款小型开源权重模型，性能与效率对标中国开源模型，瞄准开源AI领先地位。"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "8eff9201919d8ab1",
+   "tk": "c2189227fb173c74",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "event_key": "uslutnickrequirebricksmuggledchips",
+   "one_line": "美商务部长Lutnick称将要求芯片厂商为受控芯片加装软件，流入禁售地即失效。"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "e6f53971177c6bc5",
+   "tk": "b0807fce77915283",
+   "title": "美光拟在纽约州投资250亿美元建设在美首个高带宽内存先进封装基地",
+   "event_key": "micronnyhbmpackagingplant25b",
+   "one_line": "美光宣布在纽约州投资250亿美元建首个HBM先进封装基地，创造约1.8万岗位。"
   }
  ]
 }
