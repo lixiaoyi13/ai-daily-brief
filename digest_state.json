@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-18",
- "sent_at": "2026-12-18 08:00:08",
+ "last_sent": "2026-12-19",
+ "sent_at": "2026-12-19 08:00:08",
  "recent": [
   {
    "date": "2026-11-25",
@@ -400,6 +400,30 @@
    "title": "美光拟在纽约州投资250亿美元建设在美首个高带宽内存先进封装基地",
    "event_key": "micronnyhbmpackagingplant25b",
    "one_line": "美光宣布在纽约州投资250亿美元建首个HBM先进封装基地，创造约1.8万岗位。"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "3aeade938fbaf241",
+   "tk": "ea1e3ff326de3ff4",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "event_key": "openaigptlive12fullduplexvideolaunch",
+   "one_line": "OpenAI推出GPT-Live-1.2，ChatGPT与API可实时看视频并同步听答，交互能力升级。"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "d2f963af8d6bf8f7",
+   "tk": "cac23aa31d7e5afc",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "event_key": "ftcdojreverseacquihireantitrustreview",
+   "one_line": "FTC与DOJ发布政策声明，AI时代常见的反向收购人才交易须经反垄断审查。"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "4c9bc0c69cfdf840",
+   "tk": "f35dc37d017480f5",
+   "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+   "event_key": "googlejeffdeandeparture",
+   "one_line": "谷歌核心AI人物Jeff Dean离职，谢尔盖·布林重新掌权，或影响谷歌AI组织架构。"
   }
  ]
 }
