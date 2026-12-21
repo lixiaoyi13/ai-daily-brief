@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-20",
- "sent_at": "2026-12-20 08:00:06",
+ "last_sent": "2026-12-21",
+ "sent_at": "2026-12-21 08:00:06",
  "recent": [
   {
    "date": "2026-11-25",
@@ -424,6 +424,14 @@
    "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
    "event_key": "googlejeffdeandeparture",
    "one_line": "谷歌核心AI人物Jeff Dean离职，谢尔盖·布林重新掌权，或影响谷歌AI组织架构。"
+  },
+  {
+   "date": "2026-12-21",
+   "key": "6fa6518090905c58",
+   "tk": "f35096146dad3e1a",
+   "title": "US Senate passes new chip export controls",
+   "event_key": "ussenatechipexportcontrolsbillpassed",
+   "one_line": "美国参议院通过新芯片出口管制法案，众议院或于周一审议，或进一步收紧对华芯片出口。"
   }
  ]
 }
