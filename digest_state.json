@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-21",
- "sent_at": "2026-12-21 08:00:06",
+ "last_sent": "2026-12-22",
+ "sent_at": "2026-12-22 08:00:05",
  "recent": [
   {
    "date": "2026-11-25",
@@ -432,6 +432,30 @@
    "title": "US Senate passes new chip export controls",
    "event_key": "ussenatechipexportcontrolsbillpassed",
    "one_line": "美国参议院通过新芯片出口管制法案，众议院或于周一审议，或进一步收紧对华芯片出口。"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "76d5f1aac1093eb3",
+   "tk": "f7c864f5250c7c10",
+   "title": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，强化编程与视觉能力",
+   "event_key": "anthropicclaudeopus56sonnet56launch",
+   "one_line": "Anthropic推出Opus 5.6和Sonnet 5.6，强化编程与3D视觉，API定价不变，Sonnet成免费默认模型。"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "73718ec6f837737c",
+   "tk": "9b0040d001a77376",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "event_key": "ushousechipexportcontrolsbillspassed",
+   "one_line": "美众议院331-0通过含AI OVERWATCH等三项芯片出口管制法案并送交特朗普，对华芯片出口或进一步收紧。"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "6c6bf9729b708b2e",
+   "tk": "e6e6edca73bfbd75",
+   "title": "Introducing OpenAI Voyager",
+   "event_key": "openaivoyagerprogramlaunch",
+   "one_line": "OpenAI启动Voyager计划，向企业和研究者开放下一代AI能力，用于攻克长期难题。"
   }
  ]
 }
