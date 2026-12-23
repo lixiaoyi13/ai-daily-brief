@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-22",
- "sent_at": "2026-12-22 08:00:05",
+ "last_sent": "2026-12-23",
+ "sent_at": "2026-12-23 08:00:08",
  "recent": [
   {
    "date": "2026-11-25",
@@ -456,6 +456,30 @@
    "title": "Introducing OpenAI Voyager",
    "event_key": "openaivoyagerprogramlaunch",
    "one_line": "OpenAI启动Voyager计划，向企业和研究者开放下一代AI能力，用于攻克长期难题。"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "aeb6ccc70b9b6bc6",
+   "tk": "83b3ddf1046fa71f",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "event_key": "openaichatgptfinancialservicesgpt63astra",
+   "one_line": "OpenAI升级ChatGPT金融服务，新增金融推理、公司筛查与两个金融数据集，面向银行资管开放。"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "8787fe733a06f399",
+   "tk": "cfbe588043edf772",
+   "title": "英伟达制定首席执行官应急继任计划",
+   "event_key": "nvidiaceosuccessionplan",
+   "one_line": "黄仁勋称已与董事会制定继任计划，覆盖销售、供应链与财务，应对CEO突发缺位。"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "f57e40f494cba8ea",
+   "tk": "3109e3089aaf274c",
+   "title": "以色列将斥资8.77亿美元用于获取英伟达人工智能算力",
+   "event_key": "nebiusisraelgpucomputedeal",
+   "one_line": "以色列与Nebius签六年8.77亿美元合同，以英伟达最新GPU服务高校政府企业，2027年11月可用。"
   }
  ]
 }
