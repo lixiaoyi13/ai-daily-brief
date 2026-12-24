@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-23",
- "sent_at": "2026-12-23 08:00:08",
+ "last_sent": "2026-12-24",
+ "sent_at": "2026-12-24 08:00:16",
  "recent": [
   {
    "date": "2026-11-25",
@@ -480,6 +480,14 @@
    "title": "以色列将斥资8.77亿美元用于获取英伟达人工智能算力",
    "event_key": "nebiusisraelgpucomputedeal",
    "one_line": "以色列与Nebius签六年8.77亿美元合同，以英伟达最新GPU服务高校政府企业，2027年11月可用。"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "f31490962a427c6d",
+   "tk": "3b6dfea478a40b0c",
+   "title": "SK海力士将向新成立的AI及半导体投资基金出资100亿美元",
+   "event_key": "skhynixaisemiconductorfund10b",
+   "one_line": "SK海力士宣布向新设AI及半导体基金出资100亿美元，2027年按季度缴付，加码AI产业链投资。"
   }
  ]
 }
