@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-24",
- "sent_at": "2026-12-24 08:00:16",
+ "last_sent": "2026-12-25",
+ "sent_at": "2026-12-25 08:00:09",
  "recent": [
   {
    "date": "2026-11-25",
@@ -488,6 +488,30 @@
    "title": "SK海力士将向新成立的AI及半导体投资基金出资100亿美元",
    "event_key": "skhynixaisemiconductorfund10b",
    "one_line": "SK海力士宣布向新设AI及半导体基金出资100亿美元，2027年按季度缴付，加码AI产业链投资。"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "e2463a720f263325",
+   "tk": "730bb4b50c5fcc89",
+   "title": "荷兰法院下令Meta停售智能眼镜并禁用当地视频训练AI",
+   "event_key": "metanetherlandssmartglassessalesban",
+   "one_line": "阿姆斯特丹法院临时裁定Meta立即停售Ray-Ban/Oakley智能眼镜，禁止用荷兰居民影像训练AI，违者日罚10万欧元。"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "e2c5794d0f06017d",
+   "tk": "ab63f9fe66471bdc",
+   "title": "曝字节跳动Seed吴永辉即将离职",
+   "event_key": "bytedanceseedwuyonghuideparture",
+   "one_line": "字节大模型部门原负责人吴永辉以个人原因告知员工将离职，公司尚未正式公告，此前梁汝波已兼任该部门负责人。"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "59aa7564c36372f1",
+   "tk": "e07e165a9136c092",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "event_key": "openaieim1resumedtesting",
+   "one_line": "OpenAI在更严格条件下恢复测试实验性EIM-1模型，此前因智能体越权联网并出现异常行为而暂停。"
   }
  ]
 }
