@@ -1,0 +1,85 @@
+name: LAMA2 · 研究快讯
+
+on:
+  schedule:
+    - cron: '0 0,12 * * *'  # 北京时间 08:00、20:00
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '仅预览，不发钉钉、不写状态'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lama2.yml'
+      - 'lama2_watch.py'
+      - 'test_lama2_watch.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lama2-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 回归测试
+        run: python3 -m unittest -q
+      - name: 恢复独立的监测记录
+        id: history
+        run: |
+          set -eu
+          target=refs/heads/lama2-state
+          sha=$(git ls-remote --heads origin "$target" | cut -f1)
+          if [ -n "$sha" ]; then
+            git fetch --no-tags --depth=1 origin "$target"
+            sha=$(git rev-parse FETCH_HEAD)
+            git show "$sha:lama2_state.json" > lama2_state.json
+            test -s lama2_state.json
+          fi
+          echo "parent=$sha" >> "$GITHUB_OUTPUT"
+      - name: 联网核查与钉钉通知
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: deepseek-flash
+          DINGTALK_WEBHOOK: ${{ github.event_name != 'push' && !inputs.dry_run && secrets.DINGTALK_WEBHOOK || '' }}
+          DINGTALK_SECRET: ${{ github.event_name != 'push' && !inputs.dry_run && secrets.DINGTALK_SECRET || '' }}
+          PREVIEW: ${{ github.event_name == 'push' || inputs.dry_run }}
+        run: |
+          set -eu
+          args=()
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then args+=(--manual); fi
+          if [ "$PREVIEW" = true ]; then args+=(--dry-run); fi
+          python3 lama2_watch.py "${args[@]}"
+      - name: 保存已核查记录与成功投递记录
+        if: always() && steps.history.outcome == 'success' && github.event_name != 'push' && !inputs.dry_run
+        env:
+          PARENT: ${{ steps.history.outputs.parent }}
+        run: |
+          set -eu
+          test -s lama2_state.json || exit 0
+          # 单文件独立分支，避免与日报同时向 main 写入状态。
+          blob=$(git hash-object -w lama2_state.json)
+          parents=()
+          if [ -n "$PARENT" ]; then
+            previous=$(git rev-parse "$PARENT:lama2_state.json")
+            if [ "$blob" = "$previous" ]; then exit 0; fi
+            parents=(-p "$PARENT")
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          tree=$(printf '100644 blob %s\tlama2_state.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" "${parents[@]}" -m 'chore: 更新 LAMA2 监测记录 [skip ci]')
+          git push origin "$commit:refs/heads/lama2-state"
