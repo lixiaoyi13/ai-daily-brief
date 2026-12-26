@@ -1,0 +1,261 @@
+{
+  "checked": {
+    "Anthropic": "2026-12-26",
+    "Anthropic 研究": "2026-12-26",
+    "CTIS": "2026-12-26",
+    "ClinicalTrials.gov": "2026-12-26",
+    "Cure CMD": "2026-12-26",
+    "FDA": "2026-12-26",
+    "LAMA2.com": "2026-12-26",
+    "Modalis": "2026-12-26",
+    "PubMed": "2026-12-26",
+    "中文索引": "2026-12-26",
+    "巴塞尔大学": "2026-12-26",
+    "日本披露": "2026-12-26",
+    "日语索引": "2026-12-26",
+    "英语索引": "2026-12-26"
+  },
+  "registries": {
+    "CTIS": {},
+    "ClinicalTrials.gov": {
+      "NCT01403402": {
+        "age": [
+          "",
+          ""
+        ],
+        "criteria": "Inclusion Criteria: Alpha 7/Alpha 9 Integrin Related Myopathy Collagen VI Related Myopathy (Ullrich through Bethlem CMD) Alpha-Dystroglycan Related Muscular Dystrophy (Dystroglycanopathy, WWS, MEB, Fukuyama, FKRP, LGMD2I, LGMD2K, LGMD2M, LGMD2N, LGMD2O) Choline Kinase B Receptor Emery-Dreifuss Muscular Dystrophy (EDMD, LGMD1B, LMNA, Emerin, FHL1, SYNE1, SYNE2, TMEM43) LAMA2 Related Muscular Dystrophy (Laminin Alpha 2 related dystrophy/MDC1A/Merosin deficient) LMNA Related Muscular Dystrophy (Laminopathy/LaminA/C, L-CMD, Emery Dreifuss muscular dystrophy) RYR1 Related Myopathy (with dystrophic presentation, including Malignant Hyperthermia, Exertional Myalgia with or without Rhabdomyolysis) SEPN1 Related Myopathy (Rigid Spine Muscular Dystrophy/RSMD1, Congenital Fiber Type Disproportion, Mallory Weiss Body Desmin, Multi-minicore Myopathy) SYNE1 (Nesprin Related Muscular Dystrophy) Telethonin Related Muscular Dystrophy (TCAP/Titin-Cap) Congenital Muscular Dystrophy Not Otherwise Specified (including Merosin Positive) Titin Related LGMD/CMD, LGMD2J Actin Aggregation Myopathy Cap Disease Central Core Disease (including Malignant Hyperthermia, Exertional Myalgia with or without Rhabdomyolysis) Centronuclear Myopathy (including Malignant Hyperthermia, Exertional Myalgia with or without Rhabdomyolysis) Congenital Fiber Type Disproportion (including Malignant Hyperthermia, Exertional Myalgia with or without Rhabdomyolysis) Core Rod Myopathy Hyaline Body Myopathy Multiminicore Myopathy Myotubular Myopathy Nemaline Myopathy Reducing Body Myopathy RYR1 Related Myopathy (including Malignant Hyperthermia, Exertional Myalgia with or without Rhabdomyolysis) Spheroid Body Myopathy Titin Related Myopathy, Titin Related Dialated Cardiomyopathy, LGMD2J Tubular Aggregate Myopathy Zebra Body Disease Myopathy Congenital Myopathy Not Otherwise Specified Congenital Myasthenic Syndrome Escobar Syndrome Myofibrillar Myopathy Exclusion Criteria: Charcot Marie Tooth Duchenne/Becker Muscular Dystrophy Facioscapulohumeral Dystrophy/FSHD Kennedy's Disease LGMD-1A (TTID) LGMD-1C (CAV3, Caveloin 3, Caveolinopathy, LQT9, VIP21) LGMD-1D (7q) LGMD-1E (6q23) LGMD-1F (7q32.1-q32.2) LGMD-1G (4q21) LGMD-2A (CAPN3/Calpainopathy) LGMD-2B (DYSF/Dysferlinopathy/Miyoshi Myopathy) LGMD-2C (SGCG) LGMD-2D (SGCA) LGMD-2E (SGCB) LGMD-2F (SGCD) LGMD-2L (AN05/Anoctamin 5) Lipodystrophy Myotonic Dystrophy Oculopharyngeal Muscular Dystrophy Spinal Muscular Atrophy",
+        "date": "2021-08-09",
+        "first": "2011-07-27",
+        "results": false,
+        "sites": [
+          "Congenital Muscle Disease International Registry (www.cmdir.org), Lakewood, United States"
+        ],
+        "status": "RECRUITING",
+        "title": "Congenital Muscle Disease Study of Patient and Family Reported Medical Information",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT01403402"
+      },
+      "NCT01805024": {
+        "age": [
+          "5 Years",
+          "16 Years"
+        ],
+        "criteria": "Inclusion Criteria: * Ambulatory and non-ambulatory patients from age 5 - 16 years (5 years old and \\<17 years old) at time of screening with a clinical picture (see below) consistent with COL6-related dystrophy (COL6-RD) or LAMA2-related dystrophy (LAMA2-RD) * Under regular review at a neuromuscular center * On adequate double-barrier contraception (if of child-bearing potential) * Stable on any allowed concomitant medications for 1 month prior to run in Phase * Forced Vital Capacity (FVC) 30-80% of the predicted value and confirmed at Screening and Baseline visit(s) For patients with Collagen VI-related dystrophy (COL6-RD)- required clinical picture: • Muscle weakness: inability to walk or, if patient is still ambulatory, inability to run and \\> 5 s for 10 m walk Genetic and Pathology: • Molecular diagnosis of COL6-RD, defined by one dominant or two recessive mutation(s) in COL6A1, COL6A2 or COL6A3 known to cause the clinical picture,, OR • Histological diagnosis showing (i) absent or significantly decreased expression of collagen VI in muscle (overall reduction or basal lamina specific) or (ii) absent or significantly abnormal matrix in skin fibroblast culture For patients with Laminin alpha 2 related dystrophy (LAMA2-RD) - required clinical picture: • Muscle weakness: Inability to walk; if patient is still ambulatory, inability to run and \\> 5 s for 10 m walk. Genetics and Pathology: • Either: 2 identified pathologic or probable pathologic mutations in LAMA2 gene OR: • 1 identified pathologic or probable pathologic mutation in LAMA 2 gene with evidence of decrease in laminin alpha 2 staining on muscle or skin biopsy OR: • Evidence of decrease in laminin alpha 2 staining on muscle or skin biopsy with matching clinical phenotype and no suspicion of alpha dystroglycanopathy (aDG-RD) (clinically or by staining on muscle biopsy) Exclusion Criteria: * Use of any investigational drug other than the study medication within 12 weeks of study start. * Recurrent hospitalisation for chest infections in previous 2 years (≥2 per year) * Patients with respiratory parameters (eg: low pulmonary function test value i.e. \\<30% or need for brief course of daytime non-invasive ventilation) currently affected by short term medications, or acute illness/ conditions (conduct baseline assessments when the patient has recovered and no longer taking acute medication) * Any need for surgery (scoliosis, gastrostomy, other) in the preceding 24 weeks or foreseen during the course of the study. * Patient has an intercurrent significant medical condition or situation which in the opinion of the Investigator or the study Medical Monitor may put the patient at significant risk, confound the study results or interfere significantly with the patient's participation in the study * Failure to thrive, defined as: * Falling 20 percentiles (20/100) in body weight in the 12 weeks preceding Screening/Baseline (based on family report of weight loss and acquiring relevant medical records) * In patients below the 3rd percentile, any further drop in body weight percentile in the 12 weeks preceding Screening/Baseline (based on family report of weight loss and acquiring relevant medical records) * Weight less than 17kg at Baseline * Morbidly obese or grossly overweight (≥86 percentile BMI in children) * History of epilepsy or on antiepileptic medication at Screening/Baseline * Diabetes * On daytime Non Invasive Ventilation (NIV) * Intake of prohibited medication (as listed in Appen",
+        "date": "2021-09-24",
+        "first": "2013-03-05",
+        "results": true,
+        "sites": [],
+        "status": "COMPLETED",
+        "title": "Congenital Muscular Dystrophy Ascending Multiple Dose Cohort Study Analyzing Pharmacokinetics at Three Dose Levels In Children and Adolescents With Assessment of Safety and Tolerability of Omigapil (CALLISTO)",
+        "type": "INTERVENTIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT01805024"
+      },
+      "NCT01836627": {
+        "age": [
+          "5 Years",
+          "20 Years"
+        ],
+        "criteria": "Inclusion Criteria: * 5 years through 20.9 years of age * for non-ambulatory, subjects, vital capacity ≥30 and ≤ 80% predicted within the past 18 months, * either gender and we will try to recruit equal numbers of male and female, with vital capacity based on the highest value in past 12 months * confirmed collagen VI CMD by gene mutation or muscle / skin biopsy OR * confirmed LAMA2-MD by clinical history and muscle / skin biopsy or by gene mutation that are non-ambulatory and not ventilator dependent. Exclusion Criteria: * a major medical condition such as diabetes, renal failure, hepatic failure, cancer, or other known systemic disease or any neuromuscular disorder other than the CMD group * inability to perform reliable Pulmonary Function Test (PFT) * tracheostomy * use of daytime ventilatory support * PFT values for vital capacity \\>80 or \\< 30 % Patients on positive pressure during sleep or who require cough augmentation will not be excluded.",
+        "date": "2016-07-26",
+        "first": "2013-04-22",
+        "results": false,
+        "sites": [],
+        "status": "COMPLETED",
+        "title": "A Study to Test Lung Stretch Therapy (Hyperinsufflation) in Children With Collagen VI Muscular Dystrophy",
+        "type": "INTERVENTIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT01836627"
+      },
+      "NCT01952028": {
+        "age": [
+          "",
+          ""
+        ],
+        "criteria": "Inclusion Criteria: * Genetic confirmation of 2 variants in LAMA2 gene OR muscle biopsy with complete absence of merosin * Complete authorization to obtain medical records for Congenital Muscle Disease International Registry * Complete authorization to obtain medical records for National Institutes of Health (NIH) * Reside in United States or Canada * Complete registration and intake survey in the Congenital Muscle Disease International Registry Exclusion Criteria: \\- Individuals with LAMA2-MD who have not had a brain MRI",
+        "date": "2018-03-07",
+        "first": "2013-09-27",
+        "results": false,
+        "sites": [],
+        "status": "WITHDRAWN",
+        "title": "LAMA2-related Muscular Dystrophy Brain Study",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT01952028"
+      },
+      "NCT03970135": {
+        "age": [
+          "1 Year",
+          "80 Years"
+        ],
+        "criteria": "Inclusion Criteria: * Patients with low skeletal muscle mass Exclusion Criteria: * Competing disorders interfering with interpretation of results * Medication that will interfere with results * Compliance problems * Participation in other clinical trials that will interfere with interpretation of results * Pregnancy or breastfeeding",
+        "date": "2019-05-31",
+        "first": "2019-05-31",
+        "results": false,
+        "sites": [],
+        "status": "COMPLETED",
+        "title": "Fat and Glucose Metabolism in Fed and Fasted State in Patients With Low Skeletal Muscle Mass",
+        "type": "INTERVENTIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT03970135"
+      },
+      "NCT04299321": {
+        "age": [
+          "2 Years",
+          "21 Years"
+        ],
+        "criteria": "Inclusion Criteria: 1. Patients diagnosed with LAMA2-CMD through: 1. genetic confirmation of two (2) pathogenic mutations in LAMA2 -OR- 2. genetic confirmation of one (1) pathogenic mutation in LAMA2, and supporting clinical phenotype based on two or more of the following: physical examination, brain imaging, muscle imaging, muscle biopsy, and creatine kinase (CK) levels (blood test) 2. Patients may be living or deceased 3. Patients may be male or female 4. Patients with available medical records between 2000-2017, documenting diagnosis, observation, and treatment between ages 0-5 years and a minimum set of data covering 12-24 months during this age period. 5. Patients with medical charts available in English 6. Patients (or Parents of minor patients) who are able to consent to participation in English or Spanish, either directly, or through their own trusted interpreter 7. Patients between the ages of 8-17 years who are able to provide assent to participation in English or Spanish, either directly, or through their own trusted interpreter Exclusion Criteria: 1. Patients not diagnosed with LAMA2-CMD 2. Patients with no available medical records documenting diagnosis, observation, and treatment between ages 0-5 years 3. Patients with medical charts not available in English 4. Patients (or Parents of minor patients) not able to consent to participation in English or Spanish, either directly, or through their own trusted interpreter",
+        "date": "2022-02-07",
+        "first": "2020-03-06",
+        "results": false,
+        "sites": [],
+        "status": "COMPLETED",
+        "title": "Retrospective Natural History Study of Infants and Toddlers With LAMA2-CMD",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT04299321"
+      },
+      "NCT04478981": {
+        "age": [
+          "1 Day",
+          "100 Years"
+        ],
+        "criteria": "Inclusion Criteria: * Willing and able to complete (part of the) measurement protocol * Willing and able to travel to Nijmegen (The Netherlands) * Dutch-speaking * Genetically-confirmed muscle disease caused by mutations in SELENON (SEPN1): congenital muscular dystrophy with early spine rigidity or congenital myopathy (multicore/minicore disease, congenital fiber type size disproportion) * Genetically confirmed muscular dystrophy caused by mutations in LAMA2: merosin-deficient muscular dystrophy 1A (early-onset LAMA2-related muscular dystrophy) or childhood-onset limb-girdle type muscular dystrophy (late-onset LAMA2-related muscular dystrophy) Exclusion Criteria: * None",
+        "date": "2023-11-18",
+        "first": "2020-07-21",
+        "results": false,
+        "sites": [],
+        "status": "COMPLETED",
+        "title": "The Natural History of Patients With Mutations in SEPN1 (SELENON) or LAMA2",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT04478981"
+      },
+      "NCT06132750": {
+        "age": [
+          "1 Day",
+          "100 Years"
+        ],
+        "criteria": "Inclusion Criteria: * Willing and able to complete (part of) the measurement protocol at the Radboudumc, Nijmegen. If patients do not wish or not able to visit our neuromuscular center, they are offered to participate in our study through home visits. * Genetic conformation of LAMA2-related muscular dystrophy or SELENON-related myopathy by two recessive (likely) pathologic mutations in the LAMA2 or SELENON gene. * Typical clinical and histological characteristics combined with genetic confirmation in a first degree relative. * Dutch speaking Exclusion Criteria: * Insufficient understanding of the Dutch language",
+        "date": "2023-11-15",
+        "first": "2023-11-15",
+        "results": false,
+        "sites": [
+          "Radboudumc, Nijmegen, Netherlands"
+        ],
+        "status": "UNKNOWN",
+        "title": "A 5-year Natural History Study in LAMA2-related Muscular Dystrophy and SELENON-related Myopathy.",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT06132750"
+      },
+      "NCT06354790": {
+        "age": [
+          "2 Years",
+          "15 Years"
+        ],
+        "criteria": "Inclusion Criteria: * Signed informed consent by the Legal Authority Responsible and/or assent by the subject (starting from 6 years old) * Subject must be * Supportive clinical phenotype and diagnosis of LAMA2-RD, confirmed by: * Two pathogenic variants in the LAMA2 gene (via a diagnostic laboratory included on an approved list of genetic testing laboratories (Annex 1)) or * Muscle biopsy with absence of merosin (laminin-211) and at least one pathogenic variant in the LAMA2 gene * Absence of another confirmed neurological genetic disease * Willingness to maintain current exercise and/or physical therapy regimen for the duration of the clinical study * Willingness to comply with the study protocol, including all the mandatory study procedures and visits * Affiliated to or a beneficiary of a French or acknowledged in France, social security scheme Exclusion Criteria: * Developmental quotient less than 70 and/or behavioral disorder requiring general anesthesia to perform an MRI * Acute medical illness or hospitalization within 30 days prior to informed consent * Participation in a previous trial of any investigational agent for LAMA2-RD, or use of any other investigational therapy within 30 days prior to informed consent, or participation in other clinical studies, within 30 days (or 5 half-lives, whichever is longer) prior to informed consent, which, in the opinion of the PI, may potentially confound results from this study * Other significant medical condition and/or overall fragility of medical status, which in the opinion of the Investigator may confound interpretation of the clinical course of LAMA2-RD * Pregnant or breastfeeding women",
+        "date": "2026-11-03",
+        "first": "2024-04-09",
+        "results": false,
+        "sites": [
+          "Plateforme d'essais cliniques pédiatriques iMotion, Paris, France"
+        ],
+        "status": "RECRUITING",
+        "title": "Natural History Study of Children With LAMA2-related Dystrophies",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT06354790"
+      },
+      "NCT06503367": {
+        "age": [
+          "",
+          "5 Years"
+        ],
+        "criteria": "Inclusion Criteria: * Signed informed consent by the subject, parent(s) or legally authorized representative (LAR) and/or assent by the subject (when applicable). * Subject must be aged birth to less than 5.0 years of age at time of consent. * A confirmed diagnosis of LAMA2-RD confirmed via: a: Two pathogenic variants in the LAMA2 gene (via a CLIA-approved laboratory) or: b. muscle biopsy with absence of merosin (laminin-211) and at least one pathogenic variant in the LAMA2 gene * Absence of another confirmed genetic disease. * Willingness to maintain current exercise and/or physical therapy regimen for the duration of the clinical study. * Willingness to comply with the study protocol, including but not limited to, all study procedures and visits. Exclusion Criteria: * Acute medical illness or hospitalization within 30 days prior to informed consent. * Participation in a previous trial of any investigational agent for LAMA2-RD within 1 month prior to informed consent, or use of any other investigational therapy (including off-label use of Losartan) within 30 days prior to informed consent, or participation in other clinical studies, within 30 days (or 3 half-lives, whichever is longer) prior to informed consent, which in the opinion of the PI, may potentially confound results from this study. * Other significant medical condition, which in the opinion of the site Principal Investigator may confound interpretation of the clinical course of LAMA2- RD.",
+        "date": "2026-08-19",
+        "first": "2024-07-16",
+        "results": false,
+        "sites": [
+          "Ann & Robert H. Lurie Children's Hospital of Chicago, Chicago, United States",
+          "Boston Children's Hospital, Boston, United States",
+          "Children's Hospital of Pittsburgh, Pittsburgh, United States",
+          "Cincinnati Children's Hospital Medical Center, Cincinnati, United States",
+          "National Institute of Neurological Disorders and Stroke, NIH, Bethesda, United States",
+          "Nationwide Children's Hospital, Columbus, United States",
+          "Stanford University, Stanford, United States",
+          "University of California, Los Angeles, Los Angeles, United States",
+          "University of Iowa Stead Family Children's Hospital, Iowa City, United States",
+          "University of Minnesota, Saint Paul, United States",
+          "University of Rochester, Rochester, United States",
+          "University of Texas Southwestern, Dallas, United States",
+          "Washington University in St. Louis, St Louis, United States"
+        ],
+        "status": "RECRUITING",
+        "title": "Observation Study in Patients Age 0-5 Years With LAMA2-related Congenital Muscular Dystrophy",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT06503367"
+      },
+      "NCT06582537": {
+        "age": [
+          "18 Years",
+          ""
+        ],
+        "criteria": "Inclusion Criteria: * LAMA2 mutation carriers: * Age \\>18 years * Heterozygous or homozygous LAMA2 c.5562+5G\\>C mutation * Written informed consent Controls: * Written informed consent * Age \\>18 years * No muscular dystrophy or other disease known to affect muscle morphology or function Exclusion Criteria: * MDC1a patients and controls: * No informed consent * Use of anti-coagulants, anti-thrombotics and other medication influencing coagulation * Have a weekly alcohol intake of ≥ 35 units (men) or ≥ 24 units (women) * Current history of drug abuse * A history of strokes * Significant concurrent illness * Ongoing participation in other clinical trials * Major surgery within 4 weeks of the visit * Pregnant or lactating women * Patients unable and/or unwilling to comply with treatment and study instructions * Any other factor that in the opinion of the investigator excludes the patient from the study",
+        "date": "2024-09-03",
+        "first": "2024-09-03",
+        "results": false,
+        "sites": [],
+        "status": "COMPLETED",
+        "title": "LAMA2 Genetic Correction",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT06582537"
+      },
+      "NCT06924125": {
+        "age": [
+          "0 Minutes",
+          "100 Years"
+        ],
+        "criteria": "Inclusion Criteria: * All patients with compatible clinical presentation and identification of 2 pathogenic variants in LAMA2, or muscle biopsy with decreased laminin alpha2 protein and at least one pathogenic variant * Signed informed consent by the Legal Authority Responsible and/or assent by the subject (starting from 6 years old)",
+        "date": "2025-04-11",
+        "first": "2025-04-11",
+        "results": false,
+        "sites": [
+          "University Hospital Vall d'Hebron, Barcelona, Spain"
+        ],
+        "status": "RECRUITING",
+        "title": "Spanish Natural History Study for LAMA2 Muscular Dystrophy",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT06924125"
+      },
+      "NCT07125040": {
+        "age": [
+          "",
+          ""
+        ],
+        "criteria": "INCLUSION Diagnosis of LAMA2-related dystrophy confirmed via: 1. Two causative mutations in the LAMA2 gene or Muscle biopsy with absence of 2. merosin (laminin-211) and at least one causative mutation in the LAMA2 gene or * Consistent phenotype and affected siblings with criteria a) or b) and * Ability to participate in study visits at least every 12 months during a 24 months period. * Ability to sign informed consent for adults or parents/ legal tutors for children EXCLUSION * Lack of a confirmed diagnosis of LAMA2-relate dystrophy * Inability to participate in study visits at least every 12 months * Medical fragility which precludes the ability to safely travel to the study site and/or participate in the study assessments",
+        "date": "2025-08-15",
+        "first": "2025-08-15",
+        "results": false,
+        "sites": [
+          "Irccs Ospedale San Raffaele, Milan, Italy"
+        ],
+        "status": "RECRUITING",
+        "title": "Characterization of the Natural History of LAMA2-RD and Identification of Novel Disease Biomarkers",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT07125040"
+      },
+      "NCT07745218": {
+        "age": [
+          "",
+          ""
+        ],
+        "criteria": "Inclusion Criteria: 1. Patients affected by LAMA2-related muscular dystrophy (LAMA2-RD) actively enrolled in the LAMA2\\_GUP24002 study. 2. Patients who have ALREADY SIGNED the informed consent for participation in the LAMA2\\_GUP24002 study, including the separate biobank-specific consent (INSPE BIOBANK CONSENT), with consent provided directly by adult patients or, in the case of minors, by their parents or legal guardians. Exclusion Criteria: An individual who meets any of the following criteria will be excluded from participation in this study: 1. Withdrawal of informed consent (to the LAMA2\\_GUP24002 study or to biobanking) prior to laboratory analysis. 2. Insufficient or degraded biological material (e.g., depleted aliquots; volumes below assay requirements; biopsy not representative of LAMA2-RD muscle). 3. Re-classification of diagnosis as a non-LAMA2-RD condition after the original enrolment in the LAMA2\\_GUP24002 study.",
+        "date": "2026-11-04",
+        "first": "2026-08-04",
+        "results": false,
+        "sites": [
+          "Irccs Ospedale San Raffaele, Milan, Italy"
+        ],
+        "status": "RECRUITING",
+        "title": "Preclinical Assessment of an Engineered HMGB1 Protein as a Novel Companion Therapy for Muscular Dystrophies",
+        "type": "OBSERVATIONAL",
+        "url": "https://clinicaltrials.gov/study/NCT07745218"
+      }
+    }
+  },
+  "seen": {},
+  "sent": []
+}
