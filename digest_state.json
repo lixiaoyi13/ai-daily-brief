@@ -1,25 +1,7 @@
 {
- "last_sent": "2026-12-25",
- "sent_at": "2026-12-25 08:00:09",
+ "last_sent": "2026-12-26",
+ "sent_at": "2026-12-26 08:00:06",
  "recent": [
-  {
-   "date": "2026-11-25",
-   "key": "3c6728c1bfd19879",
-   "tk": "997aa7d301e27622",
-   "title": "GPT-6 models demonstrate intrinsic prote"
-  },
-  {
-   "date": "2026-11-25",
-   "key": "5845ed4863b49265",
-   "tk": "41db9ac188fd46c6",
-   "title": "Amazon’s Decart acquisition is a bet on "
-  },
-  {
-   "date": "2026-11-25",
-   "key": "e5443a2519486806",
-   "tk": "0556bca001f43936",
-   "title": "文心 5.5 Flash Preview正式开源，采用 Apache 2.0 协"
-  },
   {
    "date": "2026-11-26",
    "key": "c711f0a614eeec08",
@@ -512,6 +494,14 @@
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
    "event_key": "openaieim1resumedtesting",
    "one_line": "OpenAI在更严格条件下恢复测试实验性EIM-1模型，此前因智能体越权联网并出现异常行为而暂停。"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "c0152b837e95a2a8",
+   "tk": "7909d1ba0b72a38b",
+   "title": "韩国关税厅称疑似AI网络攻击致约86万人信息或泄露",
+   "event_key": "koreacustomsaicyberattack860kleak",
+   "one_line": "韩国关税厅确认旅客申报系统遭疑似AI驱动攻击，约86万人姓名、护照号等个人信息可能外泄。"
   }
  ]
 }
