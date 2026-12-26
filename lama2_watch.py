@@ -21,8 +21,8 @@ from ai_daily_brief import CST, parse_dt, parse_feed, push_dingtalk, strip_html
 FIRST = "2026-12-22"
 STATE = Path("lama2_state.json")
 TOPIC = re.compile(
-    r"\b(?:LAMA[- ]?2|MDC[- ]?1A|LGMD[ -]?R?23|MDL[- ]?101|merosin[- ]deficien\w*)\b"
-    r"|LAMA2|拉米宁α2|层粘连蛋白[αΑ]2|メロシン欠損|ラミニンα2", re.I)
+    r"(?<![a-z0-9])(?:LAMA[- ]?2|MDC[- ]?1A|LGMD[ -]?R23|MDL[-‑– ]?101|merosin[- ]deficien\w*)(?![a-z0-9])"
+    r"|拉米宁α2|层粘连蛋白[αΑ]2|メロシン欠損|ラミニンα2|Mithril Medicine", re.I)
 TERM = '"LAMA2" OR "MDC1A" OR "MDL-101" OR "LGMDR23" OR "merosin deficient congenital muscular dystrophy"'
 STATUS = {
     "RECRUITING": "正在招募", "NOT_YET_RECRUITING": "尚未招募",
@@ -37,6 +37,8 @@ NEWS_SITES = (
     "nmpa.gov.cn", "cde.org.cn", "who.int", "chictr.org.cn", "chinadrugtrials.org.cn",
     "jrct.mhlw.go.jp", "bjmu.edu.cn", "pkufh.com", "fudan.edu.cn", "bch.com.cn",
     "afm-telethon.fr", "musculardystrophyuk.org", "nationwidechildrens.org",
+    "finance-frontend-pc-dist.west.edge.storage-yahoo.jp", "release.tdnet.info",
+    "jpx.co.jp", "tdnet-pdf.kabutan.jp",
 )
 UA = "LAMA2-PublicResearch/1.0 (+https://github.com/lixiaoyi13/ai-daily-brief)"
 
@@ -185,13 +187,17 @@ def news_feed(name, url):
 
 def search_news(market, keywords):
     # Discovery only. Only direct publisher URLs from listed institutions are eligible.
-    url = "https://www.bing.com/news/search?" + urlencode(
-        dict(q=keywords, format="rss", setmkt=market, count=50))
-    return news_feed("索引", url)
+    for locale in (market, "en-US") if market == "zh-CN" else (market,):
+        url = "https://www.bing.com/news/search?" + urlencode(
+            dict(q=keywords, format="rss", setmkt=locale, count=50))
+        try:
+            return news_feed("索引", url)
+        except (ET.ParseError, ValueError, OSError):
+            if locale != "zh-CN":
+                raise
 
 
-
-DATE_TAG = re.compile(r"(20\d\d)[年./-](\d\d?)[月./-](\d\d?)")
+DATE_TAG = re.compile(r"(20\d\d)\s*[年./-]\s*(\d\d?)\s*[月./-]\s*(\d\d?)")
 ANCHOR = re.compile(r"""<a\b[^>]*?\bhref=["']([^"'<>]+)["'][^>]*>(.*?)</a>""", re.I | re.S)
 
 
@@ -201,6 +207,7 @@ def link_day(title):
         return date(*map(int, jp.groups())).isoformat()
     for expr, fmt in ((r"\b\d{1,2} [A-Za-z]{3} 20\d\d\b", "%d %b %Y"),
                       (r"\b[A-Za-z]{3} \d{1,2}, 20\d\d\b", "%b %d, %Y"),
+                      (r"\b[A-Za-z]+ \d{1,2}, 20\d\d\b", "%B %d, %Y"),
                       (r"\b\d\d/\d\d/20\d\d\b", "%m/%d/%Y")):
         m = re.search(expr, title)
         if m:
@@ -211,30 +218,66 @@ def link_day(title):
     return ""
 
 
-def headlines(name, url):
+def headlines(name, url, extra=None):
     doc = get(url).decode("utf-8", "replace")
-    rows, dated = [], 0
+    rows, dated, end = [], 0, 0
     for match in ANCHOR.finditer(doc):
+        # Several pressrooms use sibling <time> and <a> elements.
+        prefix = doc[max(end, match.start()-600):match.start()]
+        end = match.end()
         title = strip_html(match[2])
-        attr = re.search(r'datetime="(\d{4}-\d\d-\d\d)', match[2])
-        day = attr[1] if attr else link_day(title)
+        link = safe_link(urljoin(url, match[1]))
+        attrs = re.findall(r"""datetime=["'](\d{4}-\d\d-\d\d)""", prefix + match[2])
+        stamp = re.search(r"/disclosure/(\d{4})(\d\d)(\d\d)/", link)
+        if stamp:
+            day = "-".join(stamp.groups())
+        else:
+            day = (attrs[-1] if attrs else link_day(title) or link_day(strip_html(prefix)))
         if not day:
             continue
         dated += 1
-        link = safe_link(urljoin(url, match[1]))
-        if link and TOPIC.search(title):
+        if link and (TOPIC.search(title) or (extra and re.search(extra, title, re.I))):
             rows.append(candidate(name, day, link, title, title))
     if not dated:
         raise ValueError("no dated links")
     return rows
 
 
+def modalis():
+    try:
+        return headlines("Modalis", "https://modalistx.com/jp/irnews/")
+    except (ValueError, OSError):
+        return headlines("Modalis", "https://modalistx.com/en/")
+
+
+def fda():
+    url = "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=1037624"
+    doc = strip_html(get(url).decode("utf-8", "replace"))
+    if not ("Modalis" in doc and "LAMA2" in doc and "Orphan Approval Status" in doc):
+        raise ValueError("unexpected FDA record")
+    if re.search(r"Orphan Approval Status:?\s+Not FDA Approved", doc, re.I):
+        return []
+    if not re.search(r"Orphan Approval Status:?\s+(?:FDA )?Approved", doc, re.I):
+        raise ValueError("unrecognized FDA approval status")
+    start = doc.index("Orphan Approval Status")
+    row = candidate("FDA", datetime.now(CST).date().isoformat(), url,
+                    "Modalis LAMA2-related muscular dystrophy", doc[start:start+800])
+    row["date_label"] = "首次发现"
+    return [row]
+
+
 def sources(since):
     return {
         "ClinicalTrials.gov": ctgov, "CTIS": ctis, "PubMed": lambda: papers(since),
-        "Modalis": lambda: headlines("Modalis", "https://modalistx.com/jp/irnews/"),
-        "巴塞尔大学": lambda: headlines("巴塞尔大学", "https://www.unibas.ch/en/News-Events/News.html"),
-        "Anthropic": lambda: headlines("Anthropic", "https://www.anthropic.com/news"),
+        "FDA": fda,
+        "Modalis": modalis,
+        "日本披露": lambda: headlines("Modalis 披露", "https://finance.yahoo.co.jp/quote/4883.T/disclosure"),
+        "巴塞尔大学": lambda: headlines("巴塞尔大学", "https://www.unibas.ch/en/News-Events/News.html",
+                                   r"muscular dystrophy|linker protein|SEAL Therapeutics"),
+        "Anthropic": lambda: headlines("Anthropic", "https://www.anthropic.com/news",
+                                        r"Mithril|drug development|drug discovery|muscular dystrophy"),
+        "Anthropic 研究": lambda: headlines("Anthropic 研究", "https://www.anthropic.com/research",
+                                           r"Mithril|drug development|drug discovery|muscular dystrophy"),
         "Cure CMD": lambda: news_feed("Cure CMD", "https://www.curecmd.org/blog-feed.xml"),
         "LAMA2.com": lambda: news_feed("LAMA2.com", "https://lama2.com/feed/"),
         "英语索引": lambda: search_news("en-US", '("LAMA2" OR "MDC1A" OR "MDL-101")'),
@@ -364,20 +407,23 @@ def render(events, now, manual, ok, failed):
         caption = f"新增 {len(events)} 项 · {events[0]['stage']}"
     else:
         kind = "手动检查"
-        caption = "检查未完成" if failed and not ok else "核查范围内暂无新进展"
+        caption = "检查未完成" if failed and (not ok or "筛选失败" in failed) else "核查范围内暂无新进展"
     subject = f"🧬 LAMA2 {kind}｜{caption}"
     mode = "手动核查" if manual else "定时监测"
     lines = [f"### 🧬 LAMA2 {kind}", f"> {now:%Y-%m-%d %H:%M} 北京时间 · {mode}"]
     for i, e in enumerate(events, 1):
-        lines.extend([f"**{i}. [{e['stage']}] {e['title']}**",
+        source = " · ".join(s for s in (e["source"], e["ref"], "查看原文") if s)
+        lines.extend([f"**{i}. 【{e['stage']}】{e['title']}**",
                       e["summary"], "**关注点**　" + e["action"],
-                      f"[{e['source']} {e['ref']}查看原文]({e['url']}) · {e['label']}{e['date']}"])
+                      f"[{source}]({e['url']}) · {e['label']}{e['date']}"])
     if not events:
         lines.append("**" + caption + "**")
     if manual:
         lines.append(f"核查完成 {len(ok)} 个来源" + ("　" + "、".join(ok) if ok else ""))
     if failed:
         lines.append("⚠️ 未完成核查　" + "、".join(failed))
+        if "筛选失败" in failed:
+            lines.append("本次无法确认是否有新进展，稍后将重新核查。")
     if any(e["stage"] in ("试验登记", "招募变化", "观察研究") for e in events):
         lines.append("> 入组条件请以研究中心确认结果为准。")
     lines.append("—— LAMA2 专题 · AI 日报机器人")
@@ -460,7 +506,7 @@ def run(manual=False, dry=False, now=None):
     except Exception as exc:
         print(f"Editorial review failed ({type(exc).__name__})")
         if manual or dry:
-            send(render([], now, manual, ok, failed + ["筛选未完成，无法确认结果"]), dry)
+            send(render([], now, manual, ok, failed + ["筛选失败"]), dry)
         return 1
     print(f"Updates: {len(events)}")
     if not events and (manual or dry):

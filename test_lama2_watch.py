@@ -144,6 +144,28 @@ class Watch(unittest.TestCase):
             self.assertIn("LAMA2", data["markdown"]["title"])
             self.assertIn("AI 日报", data["markdown"]["text"])
 
+    def test_time_before_link_and_disclosure_date(self):
+        raw = ('<div>Dec 22, 2026</div><a href="/news/example">Mithril Medicine</a>'
+               '<a href="https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/'
+               '20261224/100.pdf">MDL-101の研究</a>').encode()
+        with patch.object(w, "get", return_value=raw):
+            rows = w.headlines("test", "https://www.anthropic.com/")
+        self.assertEqual([r["date"] for r in rows], ["2026-12-22", "2026-12-24"])
+        self.assertFalse(w.TOPIC.search("LAMA2B LGMD23"))
+
+    def test_fda_designation_is_not_approval(self):
+        text = "Modalis LAMA2 FDA&nbsp;Orphan Approval Status: "
+        with patch.object(w, "get", return_value=(text + "Not FDA Approved").encode()):
+            self.assertEqual(w.fda(), [])
+
+    def test_fallback_news_only_allows_primary_sources(self):
+        feed = (b'<rss><channel><item><title>LAMA2 study</title>'
+                b'<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>'
+                b'<link>https://www.bing.com/news/apiclick?url=https%3A%2F%2Fwww.nih.gov%2Fnew</link>'
+                b'</item></channel></rss>')
+        with patch.object(w, "get", side_effect=[b"bad format", feed]):
+            self.assertEqual(w.search_news("zh-CN", "LAMA2")[0]["url"], "https://www.nih.gov/new")
+
 
 if __name__ == "__main__":
     unittest.main()
