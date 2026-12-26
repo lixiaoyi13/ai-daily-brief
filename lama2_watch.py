@@ -8,6 +8,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -62,6 +63,10 @@ def get(url, payload=None):
             if len(raw) > 8_000_000:
                 raise ValueError("response too large")
             return raw
+        except urllib.error.HTTPError as error:
+            if attempt or error.code < 500:
+                raise
+            time.sleep(2)
         except OSError:
             if attempt:
                 raise
@@ -250,11 +255,39 @@ def modalis():
         return headlines("Modalis", "https://modalistx.com/en/")
 
 
+def fda_labels():
+    """A product label is supporting evidence, never proof of marketing approval."""
+    terms = ' OR '.join('indications_and_usage:"' + word + '"' for word in
+                        ("LAMA2", "MDC1A", "MDL-101", "merosin deficient congenital muscular dystrophy"))
+    query = urlencode(dict(search=terms, sort="effective_time:desc", limit=25))
+    try:
+        labels = json.loads(get("https://api.fda.gov/drug/label.json?" + query))["results"]
+    except urllib.error.HTTPError as err:
+        if err.code == 404 and b"No matches found" in err.read(2048):
+            return []
+        raise
+    rows = []
+    for item in labels:
+        text = " ".join(item["indications_and_usage"])
+        if TOPIC.search(text):
+            update = datetime.strptime(item["effective_time"], "%Y%m%d")
+            link = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=" + item["set_id"]
+            rows.append(candidate("FDA 说明书", update.date().isoformat(), link,
+                                  " ".join(item.get("openfda", {}).get("brand_name", [])),
+                                  text, item["id"]))
+    return rows
+
+
 def fda():
     url = "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=1037624"
-    doc = strip_html(get(url).decode("utf-8", "replace"))
+    try:
+        doc = strip_html(get(url).decode("utf-8", "replace"))
+    except OSError:
+        print("FDA: designation page inaccessible, checking openFDA indications")
+        return fda_labels()
     if not ("Modalis" in doc and "LAMA2" in doc and "Orphan Approval Status" in doc):
-        raise ValueError("unexpected FDA record")
+        print("FDA: designation page unrecognized, checking openFDA indications")
+        return fda_labels()
     if re.search(r"Orphan Approval Status:?\s+Not FDA Approved", doc, re.I):
         return []
     if not re.search(r"Orphan Approval Status:?\s+(?:FDA )?Approved", doc, re.I):
@@ -332,6 +365,7 @@ RULES = """你为中文读者筛选 LAMA2 相关肌营养不良的公开研究�
 只选明确针对 LAMA2-RD 的实质进展。可选新试验、招募开放或实质扩大、年龄和行动能力门槛变更、新中心、首例给药、
 明确的申请/获批、结果公布、安全问题、暂停/终止、重要照护建议变化、重大临床前突破。保留负面结果。
 排除无关疾病、仅提到该基因、综述重述、个案、未验证的宣传、融资专利、计划时间表、信息不足、已知旧闻和仅格式或行政变化。
+说明书版本变更本身不推送。不得根据说明书、孤儿药认定或试验许可推断已获批上市。新闻索引内容须有明确的机构原文依据。
 登记中 previous 是旧值。CTIS 国家列表仅代表涉及国家。观察研究与治疗招募严格分开。COMPLETED 不代表有效。
 同一项目同一里程碑只留最权威一条。新数据或条件修改要保留。严禁将动物结果外推到人，严禁臆测入组或建议用药。
 每条包含 id（候选整数编号）、event（跨媒体稳定短键，项目/注册号+具体里程碑，如 mdl101-ind-filed，区分申请与获准；
@@ -411,6 +445,8 @@ def render(events, now, manual, ok, failed):
     subject = f"🧬 LAMA2 {kind}｜{caption}"
     mode = "手动核查" if manual else "定时监测"
     lines = [f"### 🧬 LAMA2 {kind}", f"> {now:%Y-%m-%d %H:%M} 北京时间 · {mode}"]
+    if events:
+        lines[1] += f" · {len(events)} 项新进展"
     for i, e in enumerate(events, 1):
         source = " · ".join(s for s in (e["source"], e["ref"], "查看原文") if s)
         lines.extend([f"**{i}. 【{e['stage']}】{e['title']}**",

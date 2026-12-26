@@ -158,6 +158,14 @@ class Watch(unittest.TestCase):
         with patch.object(w, "get", return_value=(text + "Not FDA Approved").encode()):
             self.assertEqual(w.fda(), [])
 
+    def test_fda_fallback_handles_no_matches_but_not_failures(self):
+        error = w.urllib.error.HTTPError("", 404, "Not Found", {}, io.BytesIO(b'{"message":"No matches found!"}'))
+        with patch.object(w, "get", side_effect=[TimeoutError(), error]):
+            self.assertEqual(w.fda(), [])
+        with patch.object(w, "get", side_effect=TimeoutError()):
+            with self.assertRaises(TimeoutError):
+                w.fda()
+
     def test_fallback_news_only_allows_primary_sources(self):
         feed = (b'<rss><channel><item><title>LAMA2 study</title>'
                 b'<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>'
