@@ -1,13 +1,7 @@
 {
- "last_sent": "2026-12-27",
- "sent_at": "2026-12-27 08:00:06",
+ "last_sent": "2026-12-28",
+ "sent_at": "2026-12-28 08:00:11",
  "recent": [
-  {
-   "date": "2026-11-27",
-   "key": "c881f1e7111092b0",
-   "tk": "9f5ff84d82c09ae1",
-   "title": "Nvidia hits pause on chip shipments to S"
-  },
   {
    "date": "2026-11-29",
    "key": "da0dc6110f1178a4",
@@ -478,6 +472,14 @@
    "title": "韩国关税厅称疑似AI网络攻击致约86万人信息或泄露",
    "event_key": "koreacustomsaicyberattack860kleak",
    "one_line": "韩国关税厅确认旅客申报系统遭疑似AI驱动攻击，约86万人姓名、护照号等个人信息可能外泄。"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "0f1ee0be9447fd03",
+   "tk": "f4d3eb0b991484f9",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "event_key": "googlegeminicryptanalysissafeguards",
+   "one_line": "谷歌DeepMind为Gemini新增密码学分析防护机制，限制模型被用于削弱加密技术，回应AI安全风险。"
   }
  ]
 }
