@@ -1,6 +1,6 @@
 {
- "last_sent": "2026-12-28",
- "sent_at": "2026-12-28 08:00:11",
+ "last_sent": "2026-12-29",
+ "sent_at": "2026-12-29 08:00:09",
  "recent": [
   {
    "date": "2026-11-29",
@@ -480,6 +480,30 @@
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "event_key": "googlegeminicryptanalysissafeguards",
    "one_line": "谷歌DeepMind为Gemini新增密码学分析防护机制，限制模型被用于削弱加密技术，回应AI安全风险。"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "15b7a4e9afcab762",
+   "tk": "a2b67dc370775d54",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "event_key": "usaichipexportcontrolbillenactedwithoutsignature",
+   "one_line": "特朗普称法案“有误导性”但未否决，对华先进AI芯片出口管制将依法生效。"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "4cafd9c0387696fc",
+   "tk": "aeb9107edb962d23",
+   "title": "法庭文件披露：OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布",
+   "event_key": "openaianthropicsafetystandardslawsuitclaims",
+   "one_line": "7名研究人员在州检察长法庭文件中指控两家公司放宽安全审查以加速发布，双方否认。"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "30143783c76e2605",
+   "tk": "b8c52de275f4057d",
+   "title": "Kimi K3.2 Flash模型API已上线",
+   "event_key": "kimik3dot2flashapilaunch",
+   "one_line": "Kimi K3.2 Flash API上线开放平台，支持5档推理强度，输入2元/百万token。"
   }
  ]
 }
