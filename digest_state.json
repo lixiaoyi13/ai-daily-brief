@@ -1,25 +1,7 @@
 {
- "last_sent": "2026-12-29",
- "sent_at": "2026-12-29 08:00:09",
+ "last_sent": "2026-12-30",
+ "sent_at": "2026-12-30 08:00:06",
  "recent": [
-  {
-   "date": "2026-11-29",
-   "key": "da0dc6110f1178a4",
-   "tk": "4a7de052de61ce9a",
-   "title": "OpenAI’s new countersuit accuses Apple o"
-  },
-  {
-   "date": "2026-11-29",
-   "key": "7fe342bc7af0cd36",
-   "tk": "36010c46774550f4",
-   "title": "9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速"
-  },
-  {
-   "date": "2026-11-29",
-   "key": "2106bacacc064636",
-   "tk": "0560ad317d2db3b9",
-   "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开"
-  },
   {
    "date": "2026-11-30",
    "key": "1ec4a29bd6c763ea",
@@ -504,6 +486,30 @@
    "title": "Kimi K3.2 Flash模型API已上线",
    "event_key": "kimik3dot2flashapilaunch",
    "one_line": "Kimi K3.2 Flash API上线开放平台，支持5档推理强度，输入2元/百万token。"
+  },
+  {
+   "date": "2026-12-30",
+   "key": "002f88c8490234c6",
+   "tk": "fca963dc774d12bb",
+   "title": "字节跳动推出SeedWorld世界模型",
+   "event_key": "bytedanceseedworldworldmodellaunch",
+   "one_line": "字节发布SeedWorld 1.0 Preview世界模型，面向受邀企业合作伙伴开放并逐步扩围。"
+  },
+  {
+   "date": "2026-12-30",
+   "key": "711573dcb6334a91",
+   "tk": "4487713477acb70e",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "event_key": "anthropicclaudedesktopumberfinchremoved",
+   "one_line": "Anthropic在用户反弹后移除Claude桌面端未披露的Umber Finch设备扫描模块。"
+  },
+  {
+   "date": "2026-12-30",
+   "key": "44b09ff8b8219396",
+   "tk": "17f165130cfea99b",
+   "title": "Waymo无人出租车获得宾夕法尼亚州运营许可",
+   "event_key": "waymopennsylvaniaavpermitgranted",
+   "one_line": "Waymo获宾州首份无方向盘无人驾驶运营许可，将在费城与匹兹堡落地。"
   }
  ]
 }
