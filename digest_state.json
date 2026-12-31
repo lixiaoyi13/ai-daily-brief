@@ -1,19 +1,7 @@
 {
- "last_sent": "2026-12-30",
- "sent_at": "2026-12-30 08:00:06",
+ "last_sent": "2026-12-31",
+ "sent_at": "2026-12-31 08:00:09",
  "recent": [
-  {
-   "date": "2026-11-30",
-   "key": "1ec4a29bd6c763ea",
-   "tk": "a661e533ae9ca05b",
-   "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万"
-  },
-  {
-   "date": "2026-11-30",
-   "key": "71a0fbb391cec582",
-   "tk": "ebc24122f1d4733a",
-   "title": "特朗普：英伟达CEO黄仁勋将推出新芯片"
-  },
   {
    "date": "2026-12-01",
    "key": "0cfad3f0695b6c5a",
@@ -510,6 +498,22 @@
    "title": "Waymo无人出租车获得宾夕法尼亚州运营许可",
    "event_key": "waymopennsylvaniaavpermitgranted",
    "one_line": "Waymo获宾州首份无方向盘无人驾驶运营许可，将在费城与匹兹堡落地。"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "cbb9f8e25f6fdb74",
+   "tk": "e62219e4d7b594cb",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "event_key": "googlegeminicodebreachfbiinvestigation",
+   "one_line": "FBI介入调查谷歌遭网络攻击、两款新Gemini模型代码被窃事件，谷歌正配合处置。"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "caf683e0e7999d31",
+   "tk": "56e6a426569ae944",
+   "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+   "event_key": "alibabaqwenaudio4launch",
+   "one_line": "阿里发布Qwen-Audio-4系列语音模型，语音合成能力登顶全球第一。"
   }
  ]
 }
