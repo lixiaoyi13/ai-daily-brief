@@ -1,25 +1,7 @@
 {
- "last_sent": "2026-12-31",
- "sent_at": "2026-12-31 08:00:09",
+ "last_sent": "2027-01-01",
+ "sent_at": "2027-01-01 08:00:07",
  "recent": [
-  {
-   "date": "2026-12-01",
-   "key": "0cfad3f0695b6c5a",
-   "tk": "3011b3068b135e0a",
-   "title": "Anthropic delays its next AI model as Am"
-  },
-  {
-   "date": "2026-12-01",
-   "key": "16cce5f2ac5b261c",
-   "tk": "b8d6293c6b73e31a",
-   "title": "Nvidia tightens chip controls with new h"
-  },
-  {
-   "date": "2026-12-01",
-   "key": "39066ec1cac597ce",
-   "tk": "ac036556cb11e3e1",
-   "title": "OpenAI限制对破解加密技术的相关研究"
-  },
   {
    "date": "2026-12-02",
    "key": "44a487b00a162c60",
