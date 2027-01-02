@@ -1,31 +1,7 @@
 {
- "last_sent": "2027-01-01",
- "sent_at": "2027-01-01 08:00:07",
+ "last_sent": "2027-01-02",
+ "sent_at": "2027-01-02 08:00:07",
  "recent": [
-  {
-   "date": "2026-12-02",
-   "key": "44a487b00a162c60",
-   "tk": "7c78d7829f08b3d2",
-   "title": "The unfolding Jensen Huang scandal: a ti"
-  },
-  {
-   "date": "2026-12-02",
-   "key": "bb5e70027525f6c4",
-   "tk": "754b993e80957dc7",
-   "title": "Amazon releases its first open-weight mo"
-  },
-  {
-   "date": "2026-12-02",
-   "key": "53dc691e8d77ef8a",
-   "tk": "4cc59732b711c49c",
-   "title": "亚马逊将部署速度更快的AI芯片，与Cerebras展开竞争"
-  },
-  {
-   "date": "2026-12-02",
-   "key": "492bc18c8a326d95",
-   "tk": "3874d4039c639ebd",
-   "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片"
-  },
   {
    "date": "2026-12-03",
    "key": "1386aadd75d8fa8a",
@@ -496,6 +472,22 @@
    "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
    "event_key": "alibabaqwenaudio4launch",
    "one_line": "阿里发布Qwen-Audio-4系列语音模型，语音合成能力登顶全球第一。"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "953292800cf8febc",
+   "tk": "342fb970c97ccc8c",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "event_key": "anthropicclaudedatasenttosift",
+   "one_line": "Anthropic承认两年多来误将Claude聊天标题与位置数据发送给反欺诈平台Sift，已启动整改。"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "51d23a277cd237a0",
+   "tk": "6f957e840cac36c8",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "event_key": "plaudairecorderdatabreach",
+   "one_line": "Plaud官方确认数据泄露，黑客可能获取用户录音、转写与AI摘要，影响其AI录音笔用户。"
   }
  ]
 }
